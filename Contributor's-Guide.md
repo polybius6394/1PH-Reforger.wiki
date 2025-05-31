@@ -21,10 +21,26 @@ If you haven't already, register a GitHub account, and contact the repository ow
 
 While it is possible to directly contribute from a browser, it's *highly* recommended to use GitHub Desktop. Beyond that, and Reforger Tools, you won't need any other applications.
 
-## GitHub Desktop Installation
+### GitHub Desktop Installation
 
 To install GitHub Desktop, download the installer at https://desktop.github.com/download/.
 
 Once installed, open file explorer and navigate to the installer, and double click it to run.
 
-Sign into your GitHub account, 
+Sign into your GitHub account, and then head back to the main (code) page of this repository.
+
+### Cloning the repository
+
+On the main (code) page of this repository, click the green "<> Code" button, and then "Open with GitHub desktop".
+
+You should see the "Clone a repository" menu in Desktop now. Don't touch any of the options yet, this next part is important.
+
+### Picking a file location
+
+There are three things you can do here - this is up to preference.
+
+**1. Directly link GitHub Desktop to Arma Reforger Tools.** To do this, you can set the local path to "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons". If you do it this way, any time you sync your local files with the repository's, you are directly modifying or uploading the files available in Tools.
+
+**2. Link GitHub Desktop to Arma Reforger Tools though a Symbolic Link.** This is advanced computer nerd shit, so I won't go into detail, but essentially, you can make your computer think that one folder is in a different folder. This is really good for if you want to, for example, store the project files on an external drive to save space, while keeping it directly linked.
+
+**3. Use separate folders for the repository's files and your local files.** This is slower and more space-consuming, but ensures that you don't accidentally overwrite files (or have files overwritten) when syncing.
