@@ -1,0 +1,44 @@
+Hey, this is the list of all of the mods in the repository, and information about them. If you're a contributor, feel free to add your own section for your own mod.
+
+# Template
+This section is a small template you can use when adding your own mods to this wiki. It's not required to follow, but if you don't, try to include all of this information in yours.
+
+[Mod description]
+
+Current state: [planned, WIP, functional, deprecated]
+
+Dependencies: [*Direct* dependency list. if it shows as a dependency in the Workbench settings, it goes here, otherwise not.]
+
+Contributors:
+- [contributor]
+- [contributor]
+- [contributor]
+
+License: [License name, and a link to the full license]
+
+# 1PH - Core
+
+The core mod for our main (2005) era.
+
+Current state: WIP
+
+Dependencies: RHS: Status Quo
+
+Contributors:
+- poly
+
+License: APL-SA (https://www.bohemia.net/community/licenses/arma-public-license-share-alike)
+
+# 1PH - Corbec
+
+Armed Forces of the Republic of Corbec, primarily focusing on the Corbequais Para-Hussars, and specifically built for early GWOT (2001-2005).
+
+Current state: WIP
+
+Dependencies: 1PH - Core
+
+Contributors:
+- poly
+- Citadel
+
+License: APL-SA (https://www.bohemia.net/community/licenses/arma-public-license-share-alike)
