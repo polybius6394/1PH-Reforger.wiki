@@ -39,7 +39,7 @@ You should see the "Clone a repository" menu in Desktop now. Don't touch any of 
 
 There are three things you can do here - this is up to preference.
 
-**1. Directly link GitHub Desktop to Arma Reforger Tools.** To do this, you can set the local path to "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons". If you do it this way, any time you sync your local files with the repository's, you are directly modifying or uploading the files available in Tools.
+**1. Directly link GitHub Desktop to Arma Reforger Tools.** To do this, you can set the local path to "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons". If you do it this way, any time you sync your local files with the repository's, you are directly modifying or uploading the files available in Tools, and vice versa.
 
 **2. Link GitHub Desktop to Arma Reforger Tools though a Symbolic Link.** This is advanced computer nerd shit, so I won't go into detail, but essentially, you can make your computer think that one folder is in a different folder. This is really good for if you want to, for example, store the project files on an external drive to save space, while keeping it directly linked.
 
