@@ -4,7 +4,7 @@ Hey, this is the list of all of the mods in the repository, and information abou
 
 The core mod for our main (2005) era.
 
-Current state: WIP
+Current state: Work-In-Progress
 
 Dependencies: RHS: Status Quo
 
@@ -17,7 +17,7 @@ License: APL-SA (https://www.bohemia.net/community/licenses/arma-public-license-
 
 Armed Forces of the Republic of Corbec, primarily focusing on the Corbequais Para-Hussars, and specifically built for early GWOT (2001-2005).
 
-Current state: WIP
+Current state: Work-In-Progress
 
 Dependencies: 1PH - Core
 
