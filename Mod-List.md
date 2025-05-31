@@ -6,6 +6,8 @@ The core mod for our main (2005) era.
 
 Current state: Work-In-Progress
 
+Current version: N/A
+
 Dependencies: RHS: Status Quo
 
 Contributors:
@@ -18,6 +20,8 @@ License: APL-SA (https://www.bohemia.net/community/licenses/arma-public-license-
 Armed Forces of the Republic of Corbec, primarily focusing on the Corbequais Para-Hussars, and specifically built for early GWOT (2001-2005).
 
 Current state: Work-In-Progress
+
+Current version: N/A
 
 Dependencies: 1PH - Core
 
@@ -33,6 +37,8 @@ Armed Forces of the People's Republic of Verona, specifically built for early GW
 
 Current state: Planned
 
+Current version: N/A
+
 Dependencies: 1PH - Core
 
 Contributors:
@@ -47,6 +53,8 @@ Armed Forces of the Republic of Takistan, built for early GWOT (2001-2005).
 
 Current state: Planned
 
+Current version: N/A
+
 Dependencies: 1PH - Core
 
 Contributors:
@@ -60,6 +68,8 @@ This section is a small template you can use when adding your own mods to this w
 [Mod description]
 
 Current state: [planned, WIP, functional, deprecated]
+
+Current version: [workshop version]
 
 Dependencies: [*Direct* dependency list. if it shows as a dependency in the Workbench settings, it goes here, otherwise not.]
 
