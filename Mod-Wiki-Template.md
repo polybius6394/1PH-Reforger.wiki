@@ -1,4 +1,4 @@
-This is a small template you can use when adding your own mods to this wiki. It's not required to follow, but if you don't, try to include all of this information in yours. Make sure to replace "Mod Wiki Template" with your mod's name, e.g. 1PH - Core
+This is a small template you can use when adding your own mods to this wiki. It's not required to follow, but if you don't, try to include all of this information in yours. Make sure to replace "Mod Wiki Template" with your mod's name, e.g. 1PH - Core.
 
 [Mod description]
 
