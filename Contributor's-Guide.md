@@ -39,7 +39,7 @@ You should see the "Clone a repository" menu in Desktop now. Don't touch any of 
 
 There are three things you can do here;
 
-**1. Directly link GitHub Desktop to Arma Reforger Tools.** To do this, you can set the local path to "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons". If you do it this way, any time you sync your local files with the repository's, you are directly modifying or uploading the files available in Tools, and vice versa.
+**1. Directly link GitHub Desktop to Arma Reforger Tools.** To do this, you can set the local path to "C:\Users\\[user]\Documents\My Games\ArmaReforgerWorkbench\addons". If you do it this way, any time you sync your local files with the repository's, you are directly modifying or uploading the files available in Tools, and vice versa.
 
 **2. Link GitHub Desktop to Arma Reforger Tools though a Symbolic Link.** This is advanced computer nerd shit, so I won't go into detail, but essentially, you can make your computer think that one folder is in a different folder. This is really good for if you want to, for example, store the project files on an external drive to save space, while keeping it directly linked.
 
@@ -53,11 +53,11 @@ Assuming you own Arma Reforger legally, you should also have access to Arma Refo
 
 Search for "Arma Reforger Tools" in your Steam Library, and adjust filters if necessary. Install it like you would install any other game.
 
-Once installed, launch it, and you should see a "Projects" menu pop up. By default, this should show anything within "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons".
+Once installed, launch it, and you should see a "Projects" menu pop up. By default, this should show anything within "C:\Users\\[user]\Documents\My Games\ArmaReforgerWorkbench\addons".
 
-If none show up, click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons", and then click "Select Folder". This should add all mods from the repository into Tools.
+If none show up, click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\\[user]\Documents\My Games\ArmaReforgerWorkbench\addons", and then click "Select Folder". This should add all mods from the repository into Tools.
 
-Click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\[user]\Documents\My Games\ArmaReforger\addons", and then click "Select Folder". This will make every mod you have installed readable (not editable) in Reforger Tools, allowing you to use them as dependencies. Note that you'll need to do this again to update the available mod list, e.g. after installing a new mod.
+Click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\\[user]\Documents\My Games\ArmaReforger\addons", and then click "Select Folder". This will make every mod you have installed readable (not editable) in Reforger Tools, allowing you to use them as dependencies. Note that you'll need to do this again to update the available mod list, e.g. after installing a new mod.
 
 Once all of that is done, you should have a full list of all of the repository's mods, and all mods you have installed for Reforger.
 
