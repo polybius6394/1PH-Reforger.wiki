@@ -47,9 +47,16 @@ There are three things you can do here;
 
 Any of these methods work, and it's up to your personal preference which one you use. If you're unsure, I recommend using the third option, to avoid possible unintentional overwrites/deletions. Remember: we can roll back changes through GitHub if something goes wrong.
 
-### Setting up Reforger Tools.
+### Setting up Reforger Tools
 
 Assuming you own Arma Reforger legally, you should also have access to Arma Reforger Tools on Steam.
 
 Search for "Arma Reforger Tools" in your Steam Library, and adjust filters if necessary. Install it like you would install any other game.
 
+Once installed, launch it, and you should see a "Projects" menu pop up. By default, this should show anything within "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons".
+
+If none show up, click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons", and then click "Select Folder".
+
+Click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\[user]\Documents\My Games\ArmaReforger\addons", and then click "Select Folder". This will make every mod you have installed readable (not editable) in Reforger Tools, allowing you to use them as dependencies. Note that you'll need to do this again to update the available mod list, e.g. after installing a new mod.
+
+Once all of that is done, you should have a full list of all of the repository's mods, and all mods you have installed for Reforger.
