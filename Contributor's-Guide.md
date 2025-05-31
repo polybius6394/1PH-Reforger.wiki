@@ -55,7 +55,7 @@ Search for "Arma Reforger Tools" in your Steam Library, and adjust filters if ne
 
 Once installed, launch it, and you should see a "Projects" menu pop up. By default, this should show anything within "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons".
 
-If none show up, click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons", and then click "Select Folder".
+If none show up, click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\[user]\Documents\My Games\ArmaReforgerWorkbench\addons", and then click "Select Folder". This should add all mods from the repository into Tools.
 
 Click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\[user]\Documents\My Games\ArmaReforger\addons", and then click "Select Folder". This will make every mod you have installed readable (not editable) in Reforger Tools, allowing you to use them as dependencies. Note that you'll need to do this again to update the available mod list, e.g. after installing a new mod.
 
