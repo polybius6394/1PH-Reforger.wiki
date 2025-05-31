@@ -41,6 +41,19 @@ Contributors:
 
 License: APL-SA (https://www.bohemia.net/community/licenses/arma-public-license-share-alike)
 
+# 1PH - Takistan
+
+Armed Forces of the Republic of Takistan, built for early GWOT (2001-2005).
+
+Current state: Planned
+
+Dependencies: RHS: Status Quo
+
+Contributors:
+- poly
+
+License: APL-SA (https://www.bohemia.net/community/licenses/arma-public-license-share-alike)
+
 # Template
 This section is a small template you can use when adding your own mods to this wiki. It's not required to follow, but if you don't, try to include all of this information in yours.
 
