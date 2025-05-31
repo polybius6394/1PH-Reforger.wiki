@@ -1,21 +1,5 @@
 Hey, this is the list of all of the mods in the repository, and information about them. If you're a contributor, feel free to add your own section for your own mod.
 
-# Template
-This section is a small template you can use when adding your own mods to this wiki. It's not required to follow, but if you don't, try to include all of this information in yours.
-
-[Mod description]
-
-Current state: [planned, WIP, functional, deprecated]
-
-Dependencies: [*Direct* dependency list. if it shows as a dependency in the Workbench settings, it goes here, otherwise not.]
-
-Contributors:
-- [contributor]
-- [contributor]
-- [contributor]
-
-License: [License name, and a link to the full license]
-
 # 1PH - Core
 
 The core mod for our main (2005) era.
@@ -42,3 +26,19 @@ Contributors:
 - Citadel
 
 License: APL-SA (https://www.bohemia.net/community/licenses/arma-public-license-share-alike)
+
+# Template
+This section is a small template you can use when adding your own mods to this wiki. It's not required to follow, but if you don't, try to include all of this information in yours.
+
+[Mod description]
+
+Current state: [planned, WIP, functional, deprecated]
+
+Dependencies: [*Direct* dependency list. if it shows as a dependency in the Workbench settings, it goes here, otherwise not.]
+
+Contributors:
+- [contributor]
+- [contributor]
+- [contributor]
+
+License: [License name, and a link to the full license]
