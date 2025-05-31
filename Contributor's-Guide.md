@@ -60,3 +60,5 @@ If none show up, click the "Add Project" dropdown, and then select "Scan for Pro
 Click the "Add Project" dropdown, and then select "Scan for Projects". Navigate to "C:\Users\[user]\Documents\My Games\ArmaReforger\addons", and then click "Select Folder". This will make every mod you have installed readable (not editable) in Reforger Tools, allowing you to use them as dependencies. Note that you'll need to do this again to update the available mod list, e.g. after installing a new mod.
 
 Once all of that is done, you should have a full list of all of the repository's mods, and all mods you have installed for Reforger.
+
+To open a project, double click on any project (or right click and select "open").
