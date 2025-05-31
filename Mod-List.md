@@ -33,7 +33,7 @@ Armed Forces of the People's Republic of Verona, specifically built for early GW
 
 Current state: Planned
 
-Dependencies: RHS: Status Quo
+Dependencies: 1PH - Core
 
 Contributors:
 - poly
@@ -47,7 +47,7 @@ Armed Forces of the Republic of Takistan, built for early GWOT (2001-2005).
 
 Current state: Planned
 
-Dependencies: RHS: Status Quo
+Dependencies: 1PH - Core
 
 Contributors:
 - poly
