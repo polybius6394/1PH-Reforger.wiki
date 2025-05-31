@@ -15,4 +15,16 @@ That being said, let's get you set up.
 
 # Setup
 
-So, this guide will assume that you are new to Github (most of us are tbh).
+So, this guide will assume that you are new to GitHub (most of us are tbh).
+
+If you haven't already, register a GitHub account, and contact the repository owner (poly) for contributor status. It may take a while to get the status, but you won't need that until the time comes to upload.
+
+While it is possible to directly contribute from a browser, it's *highly* recommended to use GitHub Desktop. Beyond that, and Reforger Tools, you won't need any other applications.
+
+## GitHub Desktop Installation
+
+To install GitHub Desktop, download the installer at https://desktop.github.com/download/.
+
+Once installed, open file explorer and navigate to the installer, and double click it to run.
+
+Sign into your GitHub account, 
