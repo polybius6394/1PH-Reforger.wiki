@@ -37,15 +37,13 @@ You should see the "Clone a repository" menu in Desktop now. Don't touch any of 
 
 ### Picking a file location
 
-There are three things you can do here;
+There are two things you can do here;
 
-**1. Directly link GitHub Desktop to Arma Reforger Tools.** To do this, you can set the local path to "C:\Users\\[user]\Documents\My Games\ArmaReforgerWorkbench\addons". If you do it this way, any time you sync your local files with the repository's, you are directly modifying or uploading the files available in Tools, and vice versa.
+**1. Link GitHub Desktop to Arma Reforger Tools though a Symbolic Link.** This is advanced computer nerd shit, so I won't go into detail, but essentially, you can make your computer think that one folder is in a different folder. This is really good for if you want to, for example, store the project files on an external drive to save space, while keeping it directly linked.
 
-**2. Link GitHub Desktop to Arma Reforger Tools though a Symbolic Link.** This is advanced computer nerd shit, so I won't go into detail, but essentially, you can make your computer think that one folder is in a different folder. This is really good for if you want to, for example, store the project files on an external drive to save space, while keeping it directly linked.
+**2. Use separate folders for the repository's files and your local files.** This is slower and more space-consuming, but ensures that you don't accidentally overwrite files (or have files overwritten) when syncing. You'll need to manually copy files between the folders when pushing or receiving updates.
 
-**3. Use separate folders for the repository's files and your local files.** This is slower and more space-consuming, but ensures that you don't accidentally overwrite files (or have files overwritten) when syncing. You'll need to manually copy files between the folders when pushing or receiving updates.
-
-Any of these methods work, and it's up to your personal preference which one you use. If you're unsure, I recommend using the third option, to avoid possible unintentional overwrites/deletions. Remember: we can roll back changes through GitHub if something goes wrong.
+Both of these methods work, and it's up to your personal preference which one you use. If you're unsure, I recommend using the latter option, to avoid possible unintentional overwrites/deletions. Remember: we can roll back changes through GitHub if something goes wrong.
 
 ### Setting up Reforger Tools
 
