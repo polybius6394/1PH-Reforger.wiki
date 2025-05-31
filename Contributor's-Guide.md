@@ -62,3 +62,5 @@ Click the "Add Project" dropdown, and then select "Scan for Projects". Navigate 
 Once all of that is done, you should have a full list of all of the repository's mods, and all mods you have installed for Reforger.
 
 To open a project, double click on any project (or right click and select "open").
+
+unfinished. to write: contributor, syncing/publishing (and considerations), version numbering
