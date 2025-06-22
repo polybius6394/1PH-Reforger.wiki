@@ -21,7 +21,7 @@ Armed Forces of the Republic of Corbec, primarily focusing on the Corbequais Par
 
 Current state: Functional
 
-Current version: 2.0.2
+Current version: 2.0.3
 
 Dependencies: 1PH - Core
 
