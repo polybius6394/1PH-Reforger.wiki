@@ -6,14 +6,14 @@ The core mod for our main (2005) era.
 
 Current state: Functional
 
-Current version: 2.0.0
+Current version: 2.1.0
 
-Dependencies: RHS: Status Quo
+Dependencies: RHS: Status Quo, Big Chungus Launchers
 
 Contributors:
 - poly
 
-License: APL-SA (https://www.bohemia.net/community/licenses/arma-public-license-share-alike)
+License: APL-ND (https://www.bohemia.net/community/licenses/arma-public-license-no-derivatives)
 
 # 1PH - Corbec
 
@@ -21,7 +21,7 @@ Armed Forces of the Republic of Corbec, primarily focusing on the Corbequais Par
 
 Current state: Functional
 
-Current version: 2.0.3
+Current version: 2.1.0
 
 Dependencies: 1PH - Core
 
@@ -29,7 +29,9 @@ Contributors:
 - poly
 - Citadel
 
-License: APL-SA (https://www.bohemia.net/community/licenses/arma-public-license-share-alike)
+License: APL-SA* (https://www.bohemia.net/community/licenses/arma-public-license-share-alike)
+
+*RHS Derivative content is under APL-ND.
 
 # 1PH - Verona
 
