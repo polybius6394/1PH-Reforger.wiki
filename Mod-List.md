@@ -13,7 +13,7 @@ Dependencies: RHS: Status Quo, Big Chungus Launchers
 Contributors:
 - poly
 
-License: APL-ND (https://www.bohemia.net/community/licenses/arma-public-license-no-derivatives)
+License: APL-ND (https://www.bohemia.net/community/licenses/arma-public-license-nd)
 
 # 1PH - Corbec
 
